@@ -1,12 +1,13 @@
-Infoterio es un portal de noticias de ciencia dedicado a brindar a sus usuarios una experiencia informativa completa y actualizada en el emocionante mundo de la ciencia y la tecnología. Nuestra misión es fomentar la curiosidad, el conocimiento y la apreciación por los avances científicos y tecnológicos que están moldeando nuestro mundo.
+# Infoterio, Noticias de Ciencia
+[Infoterio, un web de noticias de ciencia](https://www.infoterio.com/)a dedicado a brindar a sus usuarios una experiencia informativa completa y actualizada en el emocionante mundo de la ciencia y la tecnología. Nuestra misión es fomentar la curiosidad, el conocimiento y la apreciación por los avances científicos y tecnológicos que están moldeando nuestro mundo.
 
 ## Portada Principal:
-En la página de inicio de Infoterio, los usuarios se sumergen de inmediato en un mundo de descubrimientos y avances científicos. Aquí encontrarán una selección cuidadosamente curada de las noticias más relevantes y emocionantes del mundo de la ciencia, desde avances médicos hasta logros en la exploración espacial. La portada se actualiza constantemente para mantener a los visitantes informados sobre los eventos más recientes.
+En la página de inicio de Infoterio, los usuarios se sumergen de inmediato en un mundo de descubrimientos y avances científicos. Aquí encontrarán una selección cuidadosamente curada de las noticias más relevantes y emocionantes del mundo de la ciencia, desde avances médicos hasta [logros en la exploración espacial](https://www.infoterio.com/2023/09/Nuevo-hallazgo-agujeros-negros-a-solo-150-anos-luz-de-la-Tierra-Los-mas-cercanos.html). La portada se actualiza constantemente para mantener a los visitantes informados sobre los eventos más recientes.
 
 ## Secciones Temáticas:
 Infoterio ofrece una amplia variedad de secciones temáticas para que los usuarios exploren sus intereses específicos en el campo de la ciencia. Algunas de nuestras secciones más populares incluyen:
 
-* **Astronomía y Espacio:** Explora el cosmos y mantente al día con las últimas noticias sobre el espacio exterior, misiones espaciales y descubrimientos astronómicos.
+* **Astronomía y Espacio:** Explora el cosmos y mantente al día con las últimas noticias sobre el espacio exterior, misiones espaciales y [descubrimientos astronómicos](https://www.infoterio.com/2023/07/Descubren-monstruosas-ondas-gravitatorias-gracias-a-relojes-cosmicos-aparentemente-perturbados.html).
 
 * **Biología y Medicina:** Sumérgete en el mundo de la biología y la medicina, con noticias sobre avances en investigación médica, descubrimientos biológicos y desarrollos en la atención médica.
 
@@ -36,3 +37,5 @@ Infoterio no solo informa, sino que también educa. Ofrecemos recursos educativo
 
 ### Conclusión:
 Infoterio es más que un portal de noticias; es una plataforma que celebra la ciencia y la tecnología en todas sus formas. Nuestra misión es inspirar, educar y conectar a las personas con el apasionante mundo de la ciencia. Gracias por unirte a nosotros en este emocionante viaje de descubrimiento y aprendizaje.
+
+[Una planta de tabaco modificada genéticamente produce cocaína](https://www.infoterio.com/2022/12/Una-planta-de-tabaco-modificada-geneticamente-produce-cocaina.html)
