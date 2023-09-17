@@ -1,5 +1,5 @@
 # Infoterio, Noticias de Ciencia
-[Infoterio, un web de noticias de ciencia](https://www.infoterio.com/)a dedicado a brindar a sus usuarios una experiencia informativa completa y actualizada en el emocionante mundo de la ciencia y la tecnología. Nuestra misión es fomentar la curiosidad, el conocimiento y la apreciación por los avances científicos y tecnológicos que están moldeando nuestro mundo.
+[Infoterio, un web de noticias de ciencia](https://www.infoterio.com/) dedicado a brindar a sus usuarios una experiencia informativa completa y actualizada en el emocionante mundo de la ciencia y la tecnología. Nuestra misión es fomentar la curiosidad, el conocimiento y la apreciación por los avances científicos y tecnológicos que están moldeando nuestro mundo.
 
 ## Portada Principal:
 En la página de inicio de Infoterio, los usuarios se sumergen de inmediato en un mundo de descubrimientos y avances científicos. Aquí encontrarán una selección cuidadosamente curada de las noticias más relevantes y emocionantes del mundo de la ciencia, desde avances médicos hasta [logros en la exploración espacial](https://www.infoterio.com/2023/09/Nuevo-hallazgo-agujeros-negros-a-solo-150-anos-luz-de-la-Tierra-Los-mas-cercanos.html). La portada se actualiza constantemente para mantener a los visitantes informados sobre los eventos más recientes.
